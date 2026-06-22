@@ -44,7 +44,7 @@
     "nanoid": "2.1.11",
     "follow-redirects": "1.14.7",
     "shelljs": "0.8.4",
-    "ejs": "3.1.6",
+    "ejs": "6.0.1",
     "async": "2.6.3",
     "got": "9.6.0",
     "dns-packet": "5.2.1",

@@ -39,7 +39,7 @@
     "elliptic": "6.5.3",
     "bl": "1.2.2",
     "ua-parser-js": "0.7.28",
-    "nth-check": "1.0.2",
+    "nth-check": "3.0.1",
     "ansi-regex": "4.1.0",
     "nanoid": "2.1.11",
     "follow-redirects": "1.14.7",

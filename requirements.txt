@@ -1,6 +1,6 @@
 Django==2.2.1
 flask==0.12.2
-requests==2.19.1
+requests==2.34.2
 pyyaml==3.13
 jinja2==2.10
 cryptography==2.1.4
